@@ -1,3 +1,9 @@
 My first test project of the Gameboy we have at home 
-Pictures: ![alt](url)https://claude.ai/api/090db9a5-d007-4d1f-8b23-3e2bdbec6a6f/files/5eb3c59e-bfd1-4d17-a244-6fc91a0a3818/preview
+Pictures: 
+<img width="1454" height="819" alt="grafik" src="https://github.com/user-attachments/assets/81c68d68-3d91-4365-8b2e-d70dbb6ba832" />
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+<img width="524" height="932" alt="grafik" src="https://github.com/user-attachments/assets/ec7f7a02-7058-4612-808a-61e7d0b0e0f1" />
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+<img width="1460" height="818" alt="grafik" src="https://github.com/user-attachments/assets/c81fc9e5-7d32-467a-9988-c8257de1095a" />
+
 
